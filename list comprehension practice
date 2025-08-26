@@ -1,0 +1,31 @@
+# Create a list of squares from 1 to 10
+squares = [x**2 for x in range(1, 11)]
+print("Squares:", squares)
+
+#  Create a list of even numbers from 1 to 20
+evens = [x for x in range(1, 21) if x % 2 == 0]
+print("Even numbers:", evens)
+
+#  Create a list of odd numbers from 1 to 20
+odds = [x for x in range(1, 21) if x % 2 != 0]
+print("Odd numbers:", odds)
+
+#  Extract vowels from a string
+text = "List Comprehension in Python"
+vowels = [ch for ch in text if ch.lower() in "aeiou"]
+print("Vowels:", vowels)
+
+#  Convert all words in a sentence to uppercase
+sentence = "python list comprehension is powerful"
+uppercase_words = [word.upper() for word in sentence.split()]
+print("Uppercase words:", uppercase_words)
+
+#  Find common elements between two lists
+list1 = [1, 2, 3, 4, 5]
+list2 = [4, 5, 6, 7]
+common = [x for x in list1 if x in list2]
+print("Common elements:", common)
+
+# Create a list of tuples (number, square)
+tuples = [(x, x**2) for x in range(1, 6)]
+print("Tuples (number, square):", tuples) 
